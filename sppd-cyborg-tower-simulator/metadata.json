@@ -1,0 +1,6 @@
+{
+  "name": "SPPD Cyborg Tower Simulator",
+  "description": "A high-fidelity simulator of the Cyborg Tower from South Park: Phone Destroyer, featuring Easy, Medium, Hard, and Impossible combat modes, high-definition MP4 gameplay recording, waves of Sci-Fi enemies, and tactical energy management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
